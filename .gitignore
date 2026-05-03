@@ -1,0 +1,103 @@
+# =====================================
+# Laravel Core
+# =====================================
+/vendor/
+/node_modules/
+/public/build/
+/public/hot/
+/public/storage
+
+# =====================================
+# Environment Files
+# =====================================
+.env
+.env.backup
+.env.production
+.env.*
+# Keep the env template in version control (must appear after .env.*)
+!.env.example
+
+# =====================================
+# Storage (keep structure, ignore data)
+# =====================================
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+/storage/framework/cache/*
+!/storage/framework/cache/.gitkeep
+
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+
+/storage/app/private/*
+!/storage/app/private/.gitkeep
+
+/storage/app/public/*
+!/storage/app/public/.gitkeep
+
+# Laravel keys
+/storage/*.key
+
+# =====================================
+# Logs
+# =====================================
+*.log
+*.log.txt
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =====================================
+# PHPUnit
+# =====================================
+.phpunit.result.cache
+.phpunit.cache/
+
+# =====================================
+# IDEs
+# =====================================
+.idea/
+.vscode/
+.nova/
+.fleet/
+.zed/
+
+# =====================================
+# Composer & local PHP tooling
+# =====================================
+/auth.json
+.phpactor.json
+Homestead.json
+Homestead.yaml
+
+# =====================================
+# OS files
+# =====================================
+.DS_Store
+Thumbs.db
+
+# =====================================
+# Docker
+# =====================================
+docker-compose.override.yml
+
+# =====================================
+# Laravel Tools
+# =====================================
+/storage/telescope
+/storage/horizon
+/storage/pail
+
+# =====================================
+# Static Analysis
+# =====================================
+/.phpstan
+
+# =====================================
+# Build / Frontend
+# =====================================
+dist/
+build/
